@@ -1,7 +1,8 @@
 [[Home]]
 
 # Official Ploopy Kit Assembly
-[[Ploopy Trackball Kit Assembly]]
+[[Ploopy Trackball Kit Assembly, Revision D]]
+[[Ploopy Trackball Kit Assembly, Revision C]]
 
 # Assembly
 [[1. Introduction]]
