@@ -36,6 +36,7 @@ So, whenever you drive screws during this assembly, go slowly, and go gently. Wh
 ## Step 2: Prepare the PCB for soldering
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLW3h7TgW4pMeGjDc47PAWe1dF5GIvrqyLd6GkpU1HptAZluDdueUx8eZc4HpjNfvqAw-LjtBdi1GusgHrs4T-LBn9ZUElRqkYt3IHkLp0g9ObWjxKJO6SQ4DoEwqXNIK3G3FEOwIbTmZI0ATf30cUaD=w788-h585-no?authuser=0)
+
 Prepare the following components:
 
 - Printed circuit board
