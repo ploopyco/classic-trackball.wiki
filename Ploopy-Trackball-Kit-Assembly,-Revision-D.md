@@ -10,6 +10,10 @@ Once you've verified that it all works, you're good to go flashing new firmware.
 
 These instructions are for the Revision D of the Ploopy Classic Trackball kit. You can easily tell if you have a RevD Ploopy Classic by looking at the Top (the main body of the trackball). On its underside, there should be a letter embossed into the body, which should say "D" on it (instead of "C", "B", or "A"). If it says "D", these are the instructions for you.
 
+## Video guide
+
+Check out [u/d4v3thund3r's build guide here](https://www.youtube.com/watch?v=C0TIQlsfT2k). It's a complete guide with commentary and should provide some additional context. Please note, however, that the instructions on this page may change from time to time, and these changes may not be reflected in the video build guide.
+
 ## Main Instructions
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLV8V0x2FygI3j2wmbIopB_wwon86sEyw2pn3Tq0i49Fc2T1PNG-3bOM7x9B3eM1-wNOBpPzEgpNg8U-zUVK-0ZpuUzD-ndqfvhlXofPkX5PwlmNGMZ5qeFyRbBwtHPCfRAAJkRNOduGjtJFjJKyVaU1=w1163-h775-no?authuser=0)
