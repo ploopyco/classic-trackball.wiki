@@ -5,15 +5,6 @@
 
 [[Ploopy Trackball Kit Assembly, Revision C]]
 
-# Assembly
-[[1. Introduction]]
-
-[[2. Electronics assembly]]
-
-[[3. Enclosure assembly]]
-
-[[4. Final assembly]]
-
 # Appendices
 [[Appendix A: Printed circuit boards]]
 
@@ -26,6 +17,8 @@
 [[Appendix E: Firmware Programming (Non QMK Devices)]]
 
 [[Appendix F: Hardware]]
+
+[[Appendix G: Sourcing Your Own Ploopy]]
 
 # Legal
 [[GNU Free Documentation License]]
