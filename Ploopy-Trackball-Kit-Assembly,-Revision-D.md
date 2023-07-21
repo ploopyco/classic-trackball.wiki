@@ -12,6 +12,8 @@ These instructions are for the Revision D of the Ploopy Classic Trackball kit. Y
 
 ## Video guide
 
+[![Video assembly guide for Classic Trackball Kit](https://img.youtube.com/vi/C0TIQlsfT2k/0.jpg)](https://www.youtube.com/watch?v=C0TIQlsfT2k)
+
 Check out [u/d4v3thund3r's build guide here](https://www.youtube.com/watch?v=C0TIQlsfT2k). It's a complete guide with commentary and should provide some additional context. Please note, however, that the instructions on this page may change from time to time, and these changes may not be reflected in the video build guide.
 
 ## Main Instructions
